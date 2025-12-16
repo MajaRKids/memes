@@ -4,6 +4,7 @@
 1. Za vsak ustvarjen MEME ustvarite **ločen Issue**.
 2. Issue dodelite smiseln naslov
 3. V vsebino issue-a dodajte sliko MEME-a
+4. Pod sliko napišite Vaše ime in RV skupino
 
 ## Ocenjevanje
  Z dodajanjem 👍 reakcij na posmaezne Issue glasujte za Vaše najljubše 
